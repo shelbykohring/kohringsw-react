@@ -3,7 +3,7 @@
 ![SK Designs Landing Page](src/assets/images/sk-designs-screenshot.png)
 
 ## Description
-SK Designs is the professional portfolio for Shelby Kohring and is a free lance graphic design and web development firm operated by Shelby. 
+SK Designs is the professional portfolio for Shelby Kohring and is a free lance graphic design and web development firm operated by Shelby.  
 
 - [See the SK Designs site at shelbykohring.com](www.shelbykohring.com)
 - [See the GitHub Repository for SK Designs here](https://github.com/shelbykohring/kohringsw-react)
